@@ -233,7 +233,7 @@
 | <img src="thumbnails/185.png" width="120"> | **0185** | Beyond The Headlines #0185 \| Real News, Deeper Perspective \| 2nd December 2026 | [Episode 185](https://youtu.be/u5jBqCNoRvk?si=Cam82pudMaHB1zDJ) |
 | <img src="thumbnails/186.png" width="120"> | **0186** | Beyond The Headlines #0186 \| Real News, Deeper Perspective \| 3rd December 2026 | [Episode 186](https://youtu.be/bRCuoA2we7s?si=xfIotHKGSnRJVOv5) |
 | <img src="thumbnails/187.png" width="120"> | **0187** | Beyond The Headlines #0187 \| Real News, Deeper Perspective \| 4th December 2026 | [Episode 187](https://youtu.be/42i_XFxBbvU?si=OBZ_k2XVZvz_s7lI) |
-| <img src="thumbnails/188.png" width="120"> | **0188** | Beyond The Headlines #0188 \| Real News, Deeper Perspective \| 5th December 2026 | [Episode 188]() |
+| <img src="thumbnails/188.png" width="120"> | **0188** | Beyond The Headlines #0188 \| Real News, Deeper Perspective \| 5th December 2026 | [Episode 188](https://youtu.be/4rosp6TA3KU?si=fg7EgDohRuLG0Xwr) |
 | <img src="thumbnails/189.png" width="120"> | **0189** | Beyond The Headlines #0189 \| Real News, Deeper Perspective \| 6th December 2026 | [Episode 189]() |
 | <img src="thumbnails/190.png" width="120"> | **0190** | Beyond The Headlines #0190 \| Real News, Deeper Perspective \| 7th December 2026 | [Episode 190]() |
 | <img src="thumbnails/191.png" width="120"> | **0191** | Beyond The Headlines #0191 \| Real News, Deeper Perspective \| 8th December 2026 | [Episode 191]() |
