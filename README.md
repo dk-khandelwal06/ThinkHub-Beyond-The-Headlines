@@ -23,7 +23,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/THINKHUB-ORIGINAL-gold?style=for-the-badge">
   <img src="https://img.shields.io/badge/DAILY-NEWS-black?style=for-the-badge">
-  <img src="https://img.shields.io/badge/EPISODE-100%2B-gold?style=for-the-badge">
+  <img src="https://img.shields.io/badge/EPISODE-200%2B-gold?style=for-the-badge">
 </p>
 
 ---
@@ -34,7 +34,7 @@
 
 > **Started:** 1st June 2026  
 > **Publishing Schedule:** Daily Morning Uploads  
-> **Milestone:** 100 Episodes Completed & Going Beyond
+> **Milestone:** 200 Episodes Completed & Going Beyond
 
 ---
 
@@ -362,7 +362,7 @@ thinkhub-beyond-the-headlines/
 │   ├── 2.png
 │   ├── 3.png
 │   ├── ...
-│   └── 200.png
+│   └── 300.png
 │
 └── assets/
     ├── thinkhub-banner.png
@@ -370,6 +370,7 @@ thinkhub-beyond-the-headlines/
     ├── thinkhub-watermark.png
     ├── beyond-the-headlines-playlist-1-100.png
     ├── beyond-the-headlines-playlist-101-200.png
+    ├── beyond-the-headlines-playlist-201-300.png
     ├── beyond-the-headlines-intro.mp4
     └── beyond-the-headlines-thank-you.mp4
 ```
