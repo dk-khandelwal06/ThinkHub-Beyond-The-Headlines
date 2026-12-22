@@ -250,7 +250,7 @@
 | <img src="thumbnails/202.png" width="120"> | **0202** | Beyond The Headlines #0202 \| Real News, Deeper Perspective \| 19th December 2026 | [Episode 202](https://youtu.be/VTdUIGOEZsk?si=9WEbRmAY9SPlqjn4) |
 | <img src="thumbnails/203.png" width="120"> | **0203** | Beyond The Headlines #0203 \| Real News, Deeper Perspective \| 20th December 2026 | [Episode 203](https://youtu.be/k0EafeKmG9I?si=E7hH9GvSps2P5DH_) |
 | <img src="thumbnails/204.png" width="120"> | **0204** | Beyond The Headlines #0204 \| Real News, Deeper Perspective \| 21st December 2026 | [Episode 204](https://youtu.be/exWtNXDpx2o?si=7gWwMmY-na_rT85f) |
-| <img src="thumbnails/205.png" width="120"> | **0205** | Beyond The Headlines #0205 \| Real News, Deeper Perspective \| 22nd December 2026 | [Episode 205]() |
+| <img src="thumbnails/205.png" width="120"> | **0205** | Beyond The Headlines #0205 \| Real News, Deeper Perspective \| 22nd December 2026 | [Episode 205](https://youtu.be/Y5mE2z2Ggpk?si=QDx1hYxpQDPKRit4) |
 | <img src="thumbnails/206.png" width="120"> | **0206** | Beyond The Headlines #0206 \| Real News, Deeper Perspective \| 23rd December 2026 | [Episode 206]() |
 | <img src="thumbnails/207.png" width="120"> | **0207** | Beyond The Headlines #0207 \| Real News, Deeper Perspective \| 24th December 2026 | [Episode 207]() |
 | <img src="thumbnails/208.png" width="120"> | **0208** | Beyond The Headlines #0208 \| Real News, Deeper Perspective \| 25th December 2026 | [Episode 208]() |
